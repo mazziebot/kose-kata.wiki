@@ -16,8 +16,9 @@ Accessed through the apps menu when clicking on a message.
 Creates a note from this message, and creates a modal to set a name for the note.
 
 ### /view (name)
-Views a note ephemerally by name. 
+Views a note ephemerally by name.
 If multiple notes exist under the same name, it chooses a random one.
+This command has autocomplete based on notes available in the guild!
 
 ### /viewid (ID)
 Views a note ephemerally by ID.

@@ -54,6 +54,15 @@ Lists every note you have created, regardless of server.
 ### /search
 Fuzzy searches for a note by its name, showing the closest results first.
 
+### /alias new 
+Creates a new alias for a note (i.e. an additional name)
+
+### /alias list
+Lists the aliases for a note.
+
+### /alias remove
+Removes an alias from a note.
+
 ### /export
 Exports all notes in the server to a JSON file. You require the Manage Guild permission to use this command.
 

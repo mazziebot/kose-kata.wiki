@@ -23,11 +23,11 @@ This command has autocomplete based on notes available in the guild!
 ### /viewid (ID)
 Views a note ephemerally by ID.
 
-### /post (name)
+### /send (name) OR /post (name) OR /show (name)
 Posts a note to chat by name.
 If multiple notes exist under the same name, it chooses a random one.
 
-### /postid (ID)
+### /sendid (ID) OR /postid (ID) OR /showid (ID)
 Posts a note to chat by ID.
 
 ### /edit (ID)

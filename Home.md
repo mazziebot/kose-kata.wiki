@@ -15,19 +15,19 @@ Creates a modal to make a new note. This command has no arguments.
 Accessed through the apps menu when clicking on a message.
 Creates a note from this message, and creates a modal to set a name for the note.
 
-### /view (name)
+### /peek (name)
 Views a note ephemerally by name.
 If multiple notes exist under the same name, it chooses a random one.
-This command has autocomplete based on notes available in the guild!
+~~This command has autocomplete based on notes available in the guild!~~ Disabled for now
 
-### /viewid (ID)
+### /peekid (ID)
 Views a note ephemerally by ID.
 
-### /send (name) OR /post (name) OR /show (name)
+### /post (name)
 Posts a note to chat by name.
 If multiple notes exist under the same name, it chooses a random one.
 
-### /sendid (ID) OR /postid (ID) OR /showid (ID)
+### /postid (ID)
 Posts a note to chat by ID.
 
 ### /edit (ID)

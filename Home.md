@@ -2,7 +2,8 @@
 
 The cool thing about kose kata is its note references; When you create a note with a reference, it will show a button that you can click to go to that note when viewing the note.
 
-You can create references with this syntax: `{{note name}}`
+You can create references by name with this syntax: `{{note name}}`
+You can also create references by *ID* with this syntax: `[[note id]]`
 
 References can be recursive.
 
